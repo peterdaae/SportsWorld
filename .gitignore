@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+
+# User-specific stuff
+.vs/
+
+# Optional: config if they contain secrets
+appsettings.json
+appsettings.Development.json
+
+DS3103-Webutvikling-Exam.sln
+
+.DS_Store
+# Dependencies and builds
+node_modules/
+dist/
+
+# SQLite temp files
+*.db-shm
+*.db-wal

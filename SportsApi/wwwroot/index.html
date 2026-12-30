@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sportsworld API</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="page">
+        <header class="header">
+            <div class="header-inner">
+                <h1>Sportsworld API</h1>
+                <p class="intro-text">
+                    This backend is provided by group 2 for the the the the
+                    <span class="highlight">DS3103 Webutvikling Exam</span>
+                </p>
+            </div>
+        </header>
+
+        <main class="main-layout">
+            <div class="row-section">
+            <section class="section">
+                <h2>Endpoints for Athlete</h2>
+                <ul class="endpoint-list">
+                    <li>
+                        <code>
+                            <span class="method-get">GET</span> -> /api/athletes
+                        </code>
+                        - Get the list of athletes
+                    </li>
+                    <li>
+                        <code>
+                            <span class="method-get">GET</span> -> /api/athletes/{id}
+                        </code>
+                        – Get athlete by id
+                    </li>
+                    <li>
+                        <code>
+                            <span class="method-post">POST</span> -> /api/athletes
+                        </code>
+                        – Add a new athlete
+                    </li>
+                    <li>
+                        <code>
+                            <span class="method-put">PUT</span> -> /api/athletes/{id}
+                        </code>
+                        – Update athlete
+                    </li>
+                    <li>
+                        <code>
+                            <span class="method-delete">DELETE</span> -> /api/athletes/{id}
+                        </code>
+                        – Delete athlete
+                    </li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>Endpoints for Finances</h2>
+                <ul class="endpoint-list">
+                    <li>
+                        <code>
+                            <span class="method-get">GET</span> -> /api/finance
+                        </code>
+                        – Get finance and purchase information
+                    </li>
+                    <li>
+                        <code>
+                            <span class="method-put">PUT</span> -> /api/finance
+                        </code>
+                        – Updates finance and purchase information
+                    </li>
+                </ul>
+            </section>
+            </div>
+
+            <section class="section section-actions">
+                <h2 class="title-api">Try the API</h2>
+                <div class="button-group">
+                    <a href="/api/athlete" class="btn" target="blank">View Athlete JSON</a>
+                    <a href="/api/finance" class="btn" target="blank">View Finance JSON</a>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
