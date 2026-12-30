@@ -64,6 +64,7 @@ Then open the URL Vite prints (usually `http://localhost:5173`).
 | PUT | `/api/finance/{id}` | Update finances |
 | POST | `/api/uploadImage` | Upload an athlete image |
 
-## Note on images
+## Images
 
-The athlete photos are used for educational purposes only. All rights belong to their owners.
+The athletes use simple placeholder images with their initials, and the football logo is drawn
+for this project. No real player photos are included.
